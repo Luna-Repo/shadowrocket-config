@@ -12,6 +12,8 @@
 
 - 🔗 [![LOWERTOP](https://img.shields.io/badge/LOWERTOP-%E4%BB%93%E5%BA%93%E5%9C%B0%E5%9D%80-orange.svg)](https://github.com/LOWERTOP/Shadowrocket-First)  
 
+- 🔗 [![SynlenceLab](https://img.shields.io/badge/SynlenceLab-%E4%BB%93%E5%BA%93%E5%9C%B0%E5%9D%80-orange.svg)]([https://github.com/LOWERTOP/Shadowrocket-First](https://github.com/SynlenceLab/SynlenceRule))
+  
 ---
 
 ## 🔍 DNS 安全检测建议
